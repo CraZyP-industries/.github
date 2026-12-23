@@ -4,8 +4,8 @@
 
 ## Products
 
-- **[CartVault](https://crazypproductions.com/cartvault)** — Product from CraZyP Productions (private repository).
-- **[RightBack TV](https://crazypproductions.com/rightbacktv)** — In development for Apple TV (private repository).
+- **[CartVault](https://crazypproductions.com/cartvault)** — An iOS app for retro collectors, expo vendors, and game shops.
+- **[RightBack TV](https://crazypproductions.com/rightbacktv)** — A native Emby and Live TV client in development for Apple TV.
 
 ## Open Source
 
